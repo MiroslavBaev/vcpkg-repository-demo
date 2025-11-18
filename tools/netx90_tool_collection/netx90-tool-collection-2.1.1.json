@@ -1,0 +1,37 @@
+{
+    "id": "tools/netx90-tool-collection",
+    "version": "2.1.1",
+    "summary": "netX 90 Tool Collection",
+    "demands": {
+        "windows": {
+            "install": {
+                "unzip": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/hil-nxt-tool-collection_2.1.1_win32-x86-64.zip",
+                "sha256": "24320ca5ca7b0255adb1352210c1e16731fe088a6ce180174fb2efdeaeab1b72"
+            },
+            "exports": {
+                "paths": {
+                    "PATH": ["hboot_image_compiler/hboot_image_compiler_app, hboot_image_compiler/hboot_image_compiler_com, hboot_image_sign, hwconfig"],
+                    "HBOOT_COMPILER_APP": "hboot_image_compiler/hboot_image_compiler_app/hboot_image_compiler_app.exe",
+                    "HBOOT_COMPILER_COM": "hboot_image_compiler/hboot_image_compiler_com/hboot_image_compiler_com.exe",
+                    "HBOOT_IMAGE_SIGN": "hboot_image_sign/hboot_image_sign.exe",
+                    "HWCONFIG": "hwconfig/hil_nxt_hwconfig.exe"
+                }
+            }
+        },
+        "linux": {
+            "install": {
+                "untar": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/hil-nxt-tool-collection_2.1.1_linux-x86-64.tar.gz",
+                "sha256": "9c79fae706b4c6112e44cb81840ddfbc201ce5e5983732747c679837569820b5"
+            },
+            "exports": {
+                "paths": {
+                    "PATH": ["hboot_image_compiler/hboot_image_compiler_app, hboot_image_compiler/hboot_image_compiler_com, hboot_image_sign, hwconfig"],
+                    "HBOOT_COMPILER_APP": "hboot_image_compiler/hboot_image_compiler_app/hboot_image_compiler_app",
+                    "HBOOT_COMPILER_COM": "hboot_image_compiler/hboot_image_compiler_com/hboot_image_compiler_com",
+                    "HBOOT_IMAGE_SIGN": "hboot_image_sign/hboot_image_sign",
+                    "HWCONFIG": "hwconfig/hil_nxt_hwconfig"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+   "id":"tools/python",
+   "version":"3.10.7",
+   "summary":"Portable Python interpreter",
+   "demands":{
+      "windows":{
+         "install":{
+            "unzip":"https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/python-3.10.7-win32-x64.zip",
+            "sha256":"d3983c67d231e78c6a17e1bd933eec7d5a9e4f206fd4dba119aa50d7db684ffa",
+            "strip":0
+         },
+         "exports":{
+            "paths":{
+               "PATH":".",
+               "PYTHONHOME":[
+                  "."
+               ],
+               "PYTHON":"python.exe"
+            }
+         }
+      },
+      "linux":{
+         "install":{
+            "untar":"https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/python-3.10.7-linux-amd64.tar.gz",
+            "sha256":"dda4e0117c3284d3bb3b2f7124aefe313374e3eb9873479fccb88295c376928e",
+            "strip":1
+         },
+         "exports":{
+            "paths":{
+               "PATH":".",
+               "PYTHONHOME":[
+                  "."
+               ],
+               "PYTHON":"python"
+            }
+         }
+      }
+   }
+}

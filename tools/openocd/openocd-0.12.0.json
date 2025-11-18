@@ -1,0 +1,37 @@
+{
+    "id": "tools/openocd",
+    "version": "0.12.0",
+    "summary": "Free and open on-chip debugging",
+    "demands": {
+        "windows": {
+            "install": {
+                "unzip": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/hilscher-openocd-0.12.0%2Bdev-hil4-win32-x64.zip",
+                "sha256": "1bd5e8ce2d22c77d0eda11133cddfad677dcdcd4a017b20b1c303f4cc1d231c3",
+                "strip": 1
+            },
+            "exports": {
+                "paths": {
+                    "PATH": "bin",
+                    "OPENOCD_HOME": ".",
+                    "OPENOCD_CONFIG_DIR": "config",
+                    "OPENOCD": "bin/openocd.exe"
+                }
+            }
+        },
+        "linux": {
+            "install": {
+                "untar": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/hilscher-openocd-0.12.0%2Bdev-hil4-linux-x64.tar.gz",
+                "sha256": "5267c56add213cbc0c601cfadd2045ff677ba62a7015586eab7b453cd09881e3",
+                "strip": 1
+            },
+            "exports": {
+                "paths": {
+                    "PATH": "bin",
+                    "OPENOCD_HOME": ".",
+                    "OPENOCD_CONFIG_DIR": "config",
+                    "OPENOCD": "bin/openocd"
+                }
+            }
+        }
+    }
+}

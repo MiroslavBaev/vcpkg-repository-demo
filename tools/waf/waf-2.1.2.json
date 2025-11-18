@@ -1,0 +1,42 @@
+{
+  "id": "tools/build/waf",
+  "version": "2.1.2",
+  "summary": "Waf build automation tool",
+  "requires": {
+    "tools/python": "3.10.7"
+  },
+  "demands": {
+    "windows": {
+      "install": {
+        "unzip": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/waf-2.1.2.zip",
+        "sha256": "deeafe825cd9b2bda8d0304c19ba6ac40a8cd376d22410946c0eb88716abc80a",
+        "strip": 0
+      },
+      "exports": {
+        "paths": {
+          "PATH": ["."],
+          "WAFDIR": ["."]
+        },
+		"aliases": {
+          "waf": "python \"%WAFDIR%\\waf-light\""
+        }
+      }
+    },
+    "linux": {
+      "install": {
+        "untar": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/waf-2.1.2.tar.gz",
+        "sha256": "13b26eec6de53d37e085c46385e64b30c05c719fdddd676284d66b92b7f9cacb",
+        "strip": 0
+      },
+      "exports": {
+        "paths": {
+          "PATH": ["dist"],
+          "WAFDIR": ["dist"]
+        },
+        "aliases": {
+          "waf": "python \"%WAFDIR%\\waf-light\""
+        }
+      }
+    }
+  }
+}

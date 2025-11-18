@@ -1,0 +1,41 @@
+{
+  "id": "compilers/arm/arm-none-eabi-gcc",
+  "version": "9.3.1",
+  "summary": "GCC compiler for ARM CPUs",
+  "demands": {
+    "windows": {
+      "install": {
+        "unzip": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/gcc-arm-none-eabi-9-2020-q2-update-win32.zip",
+        "sha256": "49d6029ecd176deaa437a15b3404f54792079a39f3b23cb46381b0e6fbbe9070",
+        "strip": 0
+      },
+      "exports": {
+        "paths": {
+          "PATH": "bin",
+          "GCC_ARM_PATH": "."
+        },
+		"tools": {
+          "gcc": "bin/arm-none-eabi-gcc.exe",
+          "gdb": "bin/arm-none-eabi-gdb.exe"
+        }
+      }
+    },
+    "linux": {
+      "install": {
+        "untar": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2",
+        "sha256": "5adc2ee03904571c2de79d5cfc0f7fe2a5c5f54f44da5b645c17ee57b217f11f",
+        "strip": 1
+      },
+      "exports": {
+        "paths": {
+          "PATH": "bin",
+          "GCC_ARM_PATH": "."
+        },
+		"tools": {
+          "gcc": "bin/arm-none-eabi-gcc",
+          "gdb": "bin/arm-none-eabi-gdb"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "id": "tools/flasher",
+    "version": "2.1.2",
+    "summary": "CLI Flasher tool",
+    "demands": {
+        "windows": {
+            "install": {
+                "unzip": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/flasher-cli_v2.1.2_Windows-x64.zip",
+                "sha256": "6603aed9aecf69b0bd0487aa0b4cd5f2c2565fd8764c19fe9d6dc95d802b516e",
+                "strip": 1
+            },
+            "exports": {
+                "paths": {
+                    "PATH": ".",
+                    "FLASHER_HOME": "."
+                }
+            }
+        },
+        "linux": {
+            "install": {
+                "untar": "https://s3.eu-central-1.amazonaws.com/netxstudio.hilscher.com/flasher-cli_v2.1.2_Ubuntu22.04-x64.tar.gz",
+                "sha256": "51b12cdee9aaef5dc7b01cf9020541bfa30bbcd3152aedcc47a378ecf524f46f",
+                "strip": 1
+            },
+            "exports": {
+                "paths": {
+                    "PATH": ".",
+                    "FLASHER_HOME": "."
+                }
+            }
+        }
+    }
+}
