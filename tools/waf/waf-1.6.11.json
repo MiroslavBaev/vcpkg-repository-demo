@@ -1,5 +1,5 @@
 {
-  "id": "tools/build/waf",
+  "id": "tools/waf",
   "version": "1.6.11",
   "summary": "Waf build automation tool",
   "requires": {
